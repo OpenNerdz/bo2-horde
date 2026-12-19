@@ -1,0 +1,23 @@
+name: Share feedback
+description: Send a playtest report, a favorite preset or a suggestion.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Posts are public. Remove account names, local paths and personal details. Please leave out crash dumps, complete logs, game files and Wine profiles.
+  - type: textarea
+    id: feedback-1
+    attributes:
+      label: "How did your session go?"
+      description: "What worked well? What would you change?"
+    validations:
+      required: true
+  - type: textarea
+    id: feedback-2
+    attributes:
+      label: "Your setup or preset"
+      description: "If useful, include your map, target, health, spawn delay, hardware and how it ran."
+    validations:
+      required: false

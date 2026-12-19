@@ -1,0 +1,37 @@
+name: Report a bug
+description: Tell us how to reproduce a problem with setup or a match.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Posts are public. Remove account names, local paths and personal details. Please leave out crash dumps, complete logs, game files and Wine profiles.
+  - type: textarea
+    id: bug-1
+    attributes:
+      label: "What went wrong?"
+      description: "Describe what happened and what you expected."
+    validations:
+      required: true
+  - type: textarea
+    id: bug-2
+    attributes:
+      label: "How can we reproduce it?"
+      description: "Include the launch route, map, target, wave size and any relevant menu settings."
+    validations:
+      required: true
+  - type: textarea
+    id: bug-3
+    attributes:
+      label: "Your setup"
+      description: "Horde release, Linux distribution, Wine version and Plutonium revision, if known."
+    validations:
+      required: true
+  - type: textarea
+    id: bug-4
+    attributes:
+      label: "Optional screenshot or log excerpt"
+      description: "Paste only relevant lines after removing personal information."
+    validations:
+      required: false

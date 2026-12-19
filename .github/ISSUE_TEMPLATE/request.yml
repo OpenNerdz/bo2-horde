@@ -1,0 +1,23 @@
+name: Request a feature
+description: Suggest a change to the launcher or offline solo gameplay.
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Posts are public. Remove account names, local paths and personal details. Please leave out crash dumps, complete logs, game files and Wine profiles.
+  - type: textarea
+    id: request-1
+    attributes:
+      label: "What would you like to do?"
+      description: "Give an example from a match or from the launcher."
+    validations:
+      required: true
+  - type: textarea
+    id: request-2
+    attributes:
+      label: "How should it work?"
+      description: "Describe the control or behavior you have in mind."
+    validations:
+      required: false
